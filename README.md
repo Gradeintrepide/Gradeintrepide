@@ -3,16 +3,6 @@
 
 <h1>Merhaba 👋, Ben Grade</h1>
 
-<p>Yenilikçi bir geliştiriciyim. Yeni teknolojileri keşfetmeyi ve yaratıcı projeler geliştirmeyi seviyorum.</p>
-<p>Fivem, Unreal Engine 5, Web css üzerinde de çalışıyorum.</p>
-<p>Python'u da es geçmemek lazım, hatta kendi onaylı bir Discord botum var.</p>
-
-<h3>💬 İletişim</h3>
-
-<p>
-E-posta: <a href="mailto:eali85109@gmail.com">eali85109@gmail.com</a>
-</p>
-
 
 
 <p>
@@ -28,8 +18,5 @@ E-posta: <a href="mailto:eali85109@gmail.com">eali85109@gmail.com</a>
 Yakında
 </p>
 
-<p align="center">
-<sub>Bu README dosyası, sizin için 12.08.2025 tarihinde düzenlendi.</sub>
-</p>
 
 </div>
